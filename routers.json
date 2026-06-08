@@ -1,0 +1,64 @@
+{
+  "routers": [
+    {
+      "name": "ALLMIKROHUB43",
+      "ip": "192.168.18.43",
+      "status": "Unknown"
+    },
+    {
+      "name": "ALLS200RTR01",
+      "ip": "192.168.200.1",
+      "status": "Unknown"
+    },
+    {
+      "name": "ALLS201RTR01",
+      "ip": "192.168.18.141",
+      "status": "Unknown"
+    },
+    {
+      "name": "ALLS202RTR01",
+      "ip": "192.168.202.1",
+      "status": "Unknown"
+    },
+    {
+      "name": "ALLS203RTR01",
+      "ip": "192.168.203.1",
+      "status": "Unknown"
+    },
+    {
+      "name": "ALLS204RTR01",
+      "ip": "192.168.204.1",
+      "status": "Unknown"
+    },
+    {
+      "name": "ALLS205RTR01",
+      "ip": "192.168.205.1",
+      "status": "Unknown"
+    },
+    {
+      "name": "ALLS206RTR01",
+      "ip": "192.168.206.1",
+      "status": "Unknown"
+    },
+    {
+      "name": "ALLS207RTR01",
+      "ip": "192.168.207.1",
+      "status": "Unknown"
+    },
+    {
+      "name": "ALLS208RTR01",
+      "ip": "192.168.208.1",
+      "status": "Unknown"
+    },
+    {
+      "name": "ALLS209RTR01",
+      "ip": "192.168.209.1",
+      "status": "Unknown"
+    },
+    {
+      "name": "ALLS232RTR01",
+      "ip": "192.168.232.1",
+      "status": "Unknown"
+    }
+  ]
+}
